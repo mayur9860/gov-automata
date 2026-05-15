@@ -1,7 +1,5 @@
 # Research Report: Governance Maturity & Algorithmic Accountability in Open Systems
 
-**Context:** Information Systems · IIM Research Internship Application  
-**Data:** 48 OSS repositories · 100 PRs each · GitHub API · May 2026
 
 ---
 
